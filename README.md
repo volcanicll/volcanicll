@@ -2,19 +2,19 @@
 
 Something gets in my way; I would rather build the fix than learn to live with it.
 
-<p align="center"><sub><!-- survey:plate -->432 commits / 12 mo · 116 active days · 42 repos · here since 2020<!-- /survey:plate --></sub></p>
+<p align="center"><sub><!-- survey:plate -->435 commits / 12 mo · 117 active days · 43 repos · here since 2020<!-- /survey:plate --></sub></p>
 
 <div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/diurnal-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="assets/diurnal-light.svg" />
-  <img alt="Commits per hour across a day, peaking at 51 commits at 14:00 and empty between 04:00 and 04:00" src="assets/diurnal-light.svg" />
+  <img alt="Commits per hour across a day, peaking at 52 commits at 14:00 and empty between 04:00 and 04:00" src="assets/diurnal-light.svg" />
 </picture>
 
 </div>
 
-<p align="center"><sub><i><!-- survey:readings -->1 more than the last survey, and one in twelve commits after 22:00, local time.<!-- /survey:readings --> <!-- survey:sleep -->04:00–04:00 is empty because that is when I sleep. <!-- /survey:sleep -->The 22:00 spike is "<b>just one more thing</b>", which has never once been one thing.</i></sub></p>
+<p align="center"><sub><i><!-- survey:readings -->3 more than the last survey, and one in twelve commits after 22:00, local time.<!-- /survey:readings --> <!-- survey:sleep -->04:00–04:00 is empty because that is when I sleep. <!-- /survey:sleep -->The 22:00 spike is "<b>just one more thing</b>", which has never once been one thing.</i></sub></p>
 
 ## Pinned
 
