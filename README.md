@@ -14,7 +14,7 @@ Something gets in my way; I would rather build the fix than learn to live with i
 
 </div>
 
-<p align="center"><sub><i><!-- survey:readings -->3 more than the last survey, and one in twelve commits after 22:00, local time.<!-- /survey:readings --> <!-- survey:sleep -->04:00–04:00 is empty because that is when I sleep. <!-- /survey:sleep -->The 22:00 spike is "<b>just one more thing</b>", which has never once been one thing.</i></sub></p>
+<p align="center"><sub><i><!-- survey:readings -->one in twelve commits after 22:00, local time.<!-- /survey:readings --> <!-- survey:sleep -->04:00–04:00 is empty because that is when I sleep. <!-- /survey:sleep -->The 22:00 spike is "<b>just one more thing</b>", which has never once been one thing.</i></sub></p>
 
 ## Pinned
 
