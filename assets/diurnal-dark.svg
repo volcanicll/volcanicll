@@ -12,7 +12,7 @@
   <rect class="night" x="44.3" y="92.0" width="164.3" height="56.0"/>
   <rect class="night" x="741.0" y="92.0" width="69.3" height="56.0"/>
   <line class="rule" x1="40.0" y1="148.0" x2="800.0" y2="148.0"/>
-  <rect class="bar" x="47.3" y="109.0" width="17.0" height="39"/>
+  <rect class="bar" x="47.3" y="107.0" width="17.0" height="41"/>
   <rect class="bar" x="79.0" y="114.0" width="17.0" height="34"/>
   <rect class="bar" x="110.7" y="119.0" width="17.0" height="29"/>
   <rect class="bar" x="142.3" y="144.0" width="17.0" height="4"/>
